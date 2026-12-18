@@ -168,3 +168,6 @@ A list of the best cybersecurity research related blogs.
 + [Star Labs Blog](https://starlabs.sg/blog/)
   - Research articles from many different aspects of cybersecurity vulnerabilities
 
++ [Ahmed Memon](https://ahmedmemon.io/)
+  - Deep dives into Linux internals, KVM, eBPF, binary formats, and detection engineering, with lab code and reproducible tests.
+<br>
